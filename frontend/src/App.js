@@ -24,7 +24,7 @@ function App() {
 
   return (
     <Router>
-      <nav className="bg-gray-800 text-white p-4">
+      <nav className="bg-gray-800 text-yellow p-4">
         <ul className="flex justify-start space-x-4">
           <li>
             <Link to="/" className="hover:bg-gray-700 p-2 rounded">
