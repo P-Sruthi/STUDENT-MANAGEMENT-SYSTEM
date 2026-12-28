@@ -3,7 +3,7 @@ const mongoose = require('mongoose');
 const studentSchema = new mongoose.Schema({
   firstName: String,
   lastName: String,
-  dob: String,
+  dob: Integer,
   email: String,
   course: String,
   enrollmentDate: String,
